@@ -1,13 +1,13 @@
-# ClearDischarge — Cotiviti Intern Assessment 
+# ClearDischarge — Agentic AI for Hospital Discharge Care
 
 > A fully local, open-source RAG-based agentic AI system for hospital discharge comprehension and post-discharge vital sign monitoring. No cloud. No internet required. No patient data leaves the device.
 
-**Author:** Fnu Ramyashree | **Assessment:** Cotiviti Intern | **Year:** 2026
+**Author:** Fnu Ramyashree | **Year:** 2026
 
 ---
 
-## 📋 Topic
-**Topic 2: Clinical Decision Making and Pattern Recognition in Health Care**
+## 📋 Focus Area
+**Clinical Decision Making and Pattern Recognition in Health Care**
 Agentic Generative AI for Treatment, Payment, and Operations (TPO)
 
 ---
@@ -42,10 +42,10 @@ Enter 7 days of daily weight and blood pressure readings. The system runs z-scor
 
 ---
 
-## ⚙️ Agentic Features (Topic 2 Primitives)
+## ⚙️ Agentic Features (Core Primitives)
 
-| Function | Topic 2 Primitive | What It Does |
-|----------|-------------------|--------------|
+| Function | Primitive | What It Does |
+|----------|-----------|--------------|
 | `classify_intent()` | Classification | Labels any query as medication / follow_up / warning_sign / diagnosis / general |
 | `route_query()` | Agentic Routing + Chain Reasoning | Decides which databases to search based on classification — never runs all 4 blindly |
 | `score_readmission_risk()` | Prediction | Predicts 30-day readmission risk (LOW/MEDIUM/HIGH) from comorbidity signals |
@@ -112,7 +112,7 @@ python run_app.py
 ## 📁 Project Structure
 
 ```
-ClearDischarge-Cotiviti/
+MediGuide/
 ├── app/
 │   └── server.py              # FastAPI backend
 ├── src/discharge_rag/

@@ -341,7 +341,7 @@ def score_readmission_risk(text: str) -> dict:
     Predict 30-day readmission risk based on clinical signals
     in the discharge note. Returns Low / Medium / High with reasoning.
     
-    This is the Prediction component for Topic 2 (Clinical Decision Making).
+    This is the Prediction component of the clinical decision-making pipeline.
     Based on research showing certain comorbidities strongly predict
     30-day readmission (Jencks et al., 2009 — 19.6% Medicare readmission rate).
     """
@@ -393,7 +393,7 @@ def detect_vitals_anomaly(readings: dict) -> dict:
     anomalies using z-score statistical analysis.
     
     This is the Time-Series Anomaly Detection + Pattern Recognition
-    component for Topic 2 (Clinical Decision Making).
+    component of the clinical decision-making pipeline.
     
     Args:
         readings: {
