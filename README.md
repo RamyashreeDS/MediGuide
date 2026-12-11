@@ -1,4 +1,4 @@
-# ClearDischarge — Agentic AI for Hospital Discharge Care
+# MediGuide — Agentic AI for Hospital Discharge Care
 
 > A fully local, open-source RAG-based agentic AI system for hospital discharge comprehension and post-discharge vital sign monitoring. No cloud. No internet required. No patient data leaves the device.
 
@@ -15,8 +15,8 @@ Agentic Generative AI for Treatment, Payment, and Operations (TPO)
 ## 📦 Deliverables
 | File | Description |
 |------|-------------|
-| `ClearDischarge_Report_Ramyashree.docx` | 2-page written report + APA references |
-| `ClearDischarge_Presentation_Ramyashree.pptx` | PowerPoint presentation |
+| `MediGuide_Report_Ramyashree.docx` | 2-page written report + APA references |
+| `MediGuide_Presentation_Ramyashree.pptx` | PowerPoint presentation |
 | `Recording_zoom.mp4` | Video walkthrough and live demo |
 | `src/`, `app/`, `static/` | Full POC source code |
 
@@ -24,12 +24,12 @@ Agentic Generative AI for Treatment, Payment, and Operations (TPO)
 
 ## 🧠 What It Does
 
-ClearDischarge has two modules:
+MediGuide has two modules:
 
 ### Module 1 — Discharge Note Explainer
 Paste a hospital discharge note and get a plain-English explanation that any patient can understand. The system explains the diagnosis, medications, follow-up steps, and warning signs — all written at a 6th grade reading level.
 
-![ClearDischarge Main UI](screenshot_main.png)
+![MediGuide Main UI](screenshot_main.png)
 
 Two new agentic panels appear with every response:
 - 🤖 **Agentic Router** — shows which sections the system decided to retrieve and why
@@ -127,8 +127,8 @@ MediGuide/
 ├── scripts/
 │   ├── download_open_corpora.py
 │   └── build_indexes.py
-├── ClearDischarge_Report_Ramyashree.docx
-├── ClearDischarge_Presentation_Ramyashree.pptx
+├── MediGuide_Report_Ramyashree.docx
+├── MediGuide_Presentation_Ramyashree.pptx
 ├── Recording_zoom.mp4
 └── requirements.txt
 ```
